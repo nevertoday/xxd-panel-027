@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 027｜Relief on Paper: presses the subject of a photo into a quiet Eastern museum-style bas-relief on thick ivory paper: the subject and a little related setting are rebuilt as shallow embossed and debossed forms in the paper's own colour, with fine shadows, minimal incised lines and calm layering, seen from above, straight on or along an axis like an exhibit, with large warm-white whitespace, a few touches of matte gold and soft warm light only on the key detail, and short text — a title, keywords, a number, place or brief line — in restrained gold or dark-grey serif aligned with the relief. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-027 or asks for embossed paper relief, Chinese museum-style bas-relief posters or ivory deboss art with matte gold from a photo.",
+  "short_description": "纸上浮雕：把照片压印成乳白厚纸上带一点哑金的东方博物馆浅浮雕",
+  "zh-CN": {
+    "name": "纸上浮雕",
+    "tagline": "把照片压印成一张乳白厚纸上的东方博物馆式浅浮雕，只在关键处点一点哑金。",
+    "look": "主体和少量相关环境被重新概括成同色系的浅浮雕，像压印在厚重的乳白纸上，靠高低差、边缘投影、细微明暗和极简线刻分出层次，一眼能认出是同一个对象。视角可以是俯瞰、正视、微俯视或沿轴线展开，像博物馆里的展陈，安静、有纵深。大面积是乳白、暖白或浅纸色留白，只在主体最关键的局部加少量哑金细节和柔和暖光。文字是标题加关键词，配少量编号、地点或一句短语，用克制的金色或深灰色衬线字体，放在中轴、主体下方或与浮雕对齐。",
+    "traits": [
+      "乳白厚纸",
+      "浅凸凹",
+      "极简线刻",
+      "哑金",
+      "展陈"
+    ],
+    "good": [
+      "轮廓和结构清楚的建筑：塔、牌坊、拱桥、亭子、老城门",
+      "器物和文物：花瓶、铜镜、香炉、一把紫砂壶",
+      "有象征感的动植物：荷花、仙鹤、一枝梅、一条锦鲤"
+    ],
+    "poor": [
+      "颜色本身很重要的照片，这里几乎只有乳白和一点金",
+      "人多、元素多、构图拥挤的场景",
+      "想要鲜艳色彩、强烈对比或光滑 3D 渲染的需求"
+    ]
+  },
+  "en": {
+    "name": "Relief on Paper",
+    "tagline": "Presses a photo into an Eastern museum-style bas-relief on thick ivory paper, with matte gold only where it matters.",
+    "look": "The subject and a little related setting are rebuilt as a shallow relief in the paper's own colour, as if embossed into heavy ivory paper, with depth built from height differences, edge shadows, subtle light and dark and minimal incised lines, so it is clearly the same object. The view can be from above, straight on, slightly high or along an axis, like a museum display, quiet and with depth. Most of the space is ivory, warm white or pale paper, with a few matte gold details and soft warm light only on the subject's key part. Text is a title and keywords with a few numbers, a place or one short phrase, in restrained gold or dark-grey serif, placed on the central axis, below the subject or aligned with the relief.",
+    "traits": [
+      "Thick ivory paper",
+      "Shallow emboss and deboss",
+      "Minimal incised line",
+      "Matte gold",
+      "Museum display"
+    ],
+    "good": [
+      "Buildings with a clear outline and structure: a pagoda, a memorial archway, an arched bridge, a pavilion, an old city gate",
+      "Objects and antiques: a vase, a bronze mirror, an incense burner, a clay teapot",
+      "Plants and animals with symbolic weight: a lotus, a crane, a plum branch, a koi"
+    ],
+    "poor": [
+      "Photos where colour matters, since this is almost all ivory with a touch of gold",
+      "Crowded scenes with many people or elements",
+      "Requests for bright colour, strong contrast or glossy 3D rendering"
+    ]
+  },
+  "ja": {
+    "name": "紙上のレリーフ",
+    "tagline": "写真を、厚い乳白色の紙に押し出した東洋の博物館風の浅浮き彫りにし、要所にだけマットな金を置きます。",
+    "look": "主役と少しの関連する環境を、紙と同じ色の浅いレリーフとして作り直し、厚い乳白色の紙に型押ししたように見せます。高低差、縁の影、繊細な明暗、ごく簡素な線刻で層を分け、同じ対象だと一目でわかるようにします。視点は俯瞰、正面、やや見下ろし、軸に沿った展開などで、博物館の展示のように静かで奥行きがあります。大部分は乳白、温かい白、淡い紙色の余白で、主役のいちばん大事な部分にだけ少しのマットな金とやわらかな暖かい光を加えます。文字はタイトルとキーワードに、少しの番号、地名、短い一言を添え、控えめな金色か濃いグレーのセリフ体で、中央の軸、主役の下、レリーフにそろえた位置に置きます。",
+    "traits": [
+      "乳白色の厚紙",
+      "浅い凹凸",
+      "簡素な線刻",
+      "マットな金",
+      "展示"
+    ],
+    "good": [
+      "輪郭と構造のはっきりした建物：塔、牌楼、アーチ橋、あずまや、古い城門",
+      "器や古美術品：花瓶、銅鏡、香炉、紫砂の急須",
+      "象徴性のある動植物：蓮、鶴、梅の一枝、錦鯉"
+    ],
+    "poor": [
+      "色そのものが大事な写真（ここではほぼ乳白と少しの金だけです）",
+      "人や要素が多く構図が詰まった場面",
+      "鮮やかな色、強いコントラスト、つるっとした 3D レンダリングを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "종이 위 부조",
+    "tagline": "사진을 두꺼운 유백색 종이에 눌러 낸 동양 박물관풍 얕은 부조로 만들고, 핵심에만 무광 금색을 둡니다.",
+    "look": "주인공과 약간의 관련 환경을 종이와 같은 색의 얕은 부조로 다시 정리해, 두꺼운 유백색 종이에 눌러 찍은 듯 보이게 합니다. 높낮이 차이, 가장자리 그림자, 섬세한 명암, 아주 간결한 음각선으로 층을 나누어 같은 대상임을 한눈에 알게 합니다. 시점은 부감, 정면, 약간 내려다보기, 축을 따라 펼치기 등으로 박물관 전시처럼 고요하고 깊이가 있습니다. 대부분은 유백색, 따뜻한 흰색, 연한 종이색 여백이고, 주인공의 가장 중요한 부분에만 약간의 무광 금색과 부드럽고 따뜻한 빛을 더합니다. 글자는 제목과 키워드에 약간의 번호, 장소, 짧은 문장을 더하며, 절제된 금색이나 짙은 회색 세리프체로 중심축, 주인공 아래, 부조와 맞춘 자리에 놓습니다.",
+    "traits": [
+      "유백색 두꺼운 종이",
+      "얕은 요철",
+      "간결한 음각선",
+      "무광 금색",
+      "전시"
+    ],
+    "good": [
+      "윤곽과 구조가 분명한 건축: 탑, 패루, 아치 다리, 정자, 옛 성문",
+      "기물과 유물: 꽃병, 청동 거울, 향로, 자사호",
+      "상징성이 있는 동식물: 연꽃, 두루미, 매화 한 가지, 비단잉어"
+    ],
+    "poor": [
+      "색 자체가 중요한 사진(여기서는 거의 유백색과 약간의 금색뿐입니다)",
+      "사람이나 요소가 많아 구도가 빽빽한 장면",
+      "선명한 색, 강한 대비, 매끈한 3D 렌더링을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "نقش بارز على الورق",
+    "tagline": "يطبع الصورة نقشاً بارزاً خفيفاً على طريقة المتاحف الشرقية فوق ورق عاجي سميك، مع ذهبي مطفأ في الموضع المهم فقط.",
+    "look": "يُعاد بناء العنصر وقليل من محيطه المرتبط به نقشاً بارزاً خفيفاً بلون الورق نفسه، كأنه مضغوط في ورق عاجي ثقيل، ويُبنى العمق من فروق الارتفاع وظلال الحواف والتدرج الرقيق بين الضوء والعتمة وخطوط محفورة قليلة، فيبقى واضحاً أنه الشيء نفسه. قد يكون المنظور من الأعلى أو من الأمام أو من ارتفاع خفيف أو على امتداد محور، كعرض في متحف، هادئاً وذا عمق. معظم المساحة عاجية أو بيضاء دافئة أو بلون ورق فاتح، مع تفاصيل قليلة بالذهبي المطفأ وضوء دافئ ناعم على أهم جزء من العنصر فقط. النص عنوان وكلمات مفتاحية مع أرقام قليلة أو مكان أو عبارة قصيرة، بخط مذيّل هادئ بلون ذهبي أو رمادي داكن، على المحور الأوسط أو تحت العنصر أو بمحاذاة النقش.",
+    "traits": [
+      "ورق عاجي سميك",
+      "نقش بارز وغائر خفيف",
+      "حفر خطي بسيط",
+      "ذهبي مطفأ",
+      "عرض متحفي"
+    ],
+    "good": [
+      "مبانٍ واضحة الحدود والبنية: معبد برجي، بوابة تذكارية، جسر مقوّس، جوسق، بوابة مدينة قديمة",
+      "أوانٍ وتحف: مزهرية، مرآة برونزية، مبخرة، إبريق شاي من الطين",
+      "نباتات وحيوانات ذات رمزية: زهرة لوتس، طائر كركي، غصن برقوق، سمكة كوي"
+    ],
+    "poor": [
+      "صور يكون اللون فيها مهماً، فالتصميم هنا عاجي تقريباً مع لمسة ذهب",
+      "مشاهد مزدحمة بالأشخاص أو العناصر",
+      "طلب ألوان زاهية أو تباين قوي أو تصيير ثلاثي الأبعاد لامع"
+    ]
+  }
+}
