@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 027｜Relief on Paper: presses the subject of a photo into a quiet Eastern museum-style bas-relief on thick ivory paper: the subject and a little related setting are rebuilt as shallow embossed and debossed forms in the paper's own colour, with fine shadows, minimal incised lines and calm layering, seen from above, straight on or along an axis like an exhibit, with large warm-white whitespace, a few touches of matte gold and soft warm light only on the key detail, and short text — a title, keywords, a number, place or brief line — in restrained gold or dark-grey serif aligned with the relief. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-027 or asks for embossed paper relief, Chinese museum-style bas-relief posters or ivory deboss art with matte gold from a photo.",
-  "short_description": "纸上浮雕：把照片压印成乳白厚纸上带一点哑金的东方博物馆浅浮雕",
+  "short_description": "素白暗纹·厚纸浅浮雕·烫金纪念封：把照片压印成乳白厚纸上带一点哑金的东方博物馆浅浮雕",
   "zh-CN": {
-    "name": "纸上浮雕",
+    "name": "素白暗纹·厚纸浅浮雕·烫金纪念封",
+    "old_name": "纸上浮雕",
+    "open": "指尖划过乳白厚纸，能摸到高高低低的凸起。浓烈色彩抽干了，只剩浅阴影和一点哑金。",
+    "points": [
+      {
+        "title": "白纸上刮着海风",
+        "text": "海边白屋那张右上角竖着「海风轻拂」四字。草坡靠细碎压痕斜着朝右伏倒，草皮明明压在纸上，风倒像还在贴着坡面吹。",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "褪成白纸还是那杯冷饮",
+        "text": "细长弯折的凸线勾出长发，举杯遮脸那张把深色冷饮和小熊猫都褪成了白纸。杯盖折边清楚，凭小熊猫轮廓和金爱心，照样认得出是那杯。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "提示词里的「压印高低差」管白纸上谁厚谁薄：主角凸高些、影子重些，背景压浅些。写单色浮雕时，先靠它分出远近，再给小焦点点上哑金。",
+    "trick_prompt": "乳白厚纸单色浅浮雕，用压印高低差和边缘投影拉开远近层次；仅在局部焦点与衬线标题点缀哑金，大片留白。",
+    "when": "抽掉颜色后结构清楚的照片都适合：古建筑、灯塔、海边小屋，或轮廓利落的人像。",
     "tagline": "把照片压印成一张乳白厚纸上的东方博物馆式浅浮雕，只在关键处点一点哑金。",
     "look": "主体和少量相关环境被重新概括成同色系的浅浮雕，像压印在厚重的乳白纸上，靠高低差、边缘投影、细微明暗和极简线刻分出层次，一眼能认出是同一个对象。视角可以是俯瞰、正视、微俯视或沿轴线展开，像博物馆里的展陈，安静、有纵深。大面积是乳白、暖白或浅纸色留白，只在主体最关键的局部加少量哑金细节和柔和暖光。文字是标题加关键词，配少量编号、地点或一句短语，用克制的金色或深灰色衬线字体，放在中轴、主体下方或与浮雕对齐。",
     "traits": [
