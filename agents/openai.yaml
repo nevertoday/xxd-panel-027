@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-027"
   short_description: "素白暗纹·厚纸浅浮雕·烫金纪念封：把照片压印成乳白厚纸上带一点哑金的东方博物馆浅浮雕"
-  default_prompt: "Use $xxd-panel-027 to turn my photo into Relief on Paper artwork."
+  default_prompt: "Use $xxd-panel-027 to turn my photo into Blind-Embossed White artwork."
 
 policy:
   allow_implicit_invocation: true

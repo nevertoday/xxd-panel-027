@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 027｜Relief on Paper: presses the subject of a photo into a quiet Eastern museum-style bas-relief on thick ivory paper: the subject and a little related setting are rebuilt as shallow embossed and debossed forms in the paper's own colour, with fine shadows, minimal incised lines and calm layering, seen from above, straight on or along an axis like an exhibit, with large warm-white whitespace, a few touches of matte gold and soft warm light only on the key detail, and short text — a title, keywords, a number, place or brief line — in restrained gold or dark-grey serif aligned with the relief. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-027 or asks for embossed paper relief, Chinese museum-style bas-relief posters or ivory deboss art with matte gold from a photo.",
+  "skill_description": "XXD Panel 027｜Blind-Embossed White · Low Relief · Gold Commemorative Cover: presses the subject of a photo into a quiet Eastern museum-style bas-relief on thick ivory paper: the subject and a little related setting are rebuilt as shallow embossed and debossed forms in the paper's own colour, with fine shadows, minimal incised lines and calm layering, seen from above, straight on or along an axis like an exhibit, with large warm-white whitespace, a few touches of matte gold and soft warm light only on the key detail, and short text — a title, keywords, a number, place or brief line — in restrained gold or dark-grey serif aligned with the relief. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-027 or asks for embossed paper relief, Chinese museum-style bas-relief posters or ivory deboss art with matte gold from a photo. Formerly Relief on Paper.",
   "short_description": "素白暗纹·厚纸浅浮雕·烫金纪念封：把照片压印成乳白厚纸上带一点哑金的东方博物馆浅浮雕",
   "zh-CN": {
     "name": "素白暗纹·厚纸浅浮雕·烫金纪念封",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Relief on Paper",
+    "name": "Blind-Embossed White · Low Relief · Gold Commemorative Cover",
+    "old_name": "Relief on Paper",
+    "open": "Run a fingertip across the thick ivory paper and you can feel the ridges rising to different heights. All the bold colour has been drained away, leaving just light shadows and a touch of matte gold.",
+    "points": [
+      {
+        "title": "Sea breeze across white paper",
+        "text": "In the white seaside house picture, four vertical characters sit in the top right: “海风轻拂” (a gentle sea breeze). Across the grassy slope, tiny pressed marks slant and lie flat to the right. The grass is pressed into paper, yet the wind still feels like it's skimming across the slope.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "Faded to white, still that cold drink",
+        "text": "In the picture of someone holding a cup over their face, long hair turns into thin, curving raised lines, while the dark cold drink and the red panda both fade to white paper. The folded rim of the cup lid stays crisp and clear. Even without colour, the red panda's outline and the little gold heart make it easy to recognise as that exact cup.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "The prompt phrase “differences in embossing height” decides what sits higher or lower on white paper: the main subject sits higher with heavier shadows, while the background stays in shallower relief. When you write a monochrome low-relief prompt, lean on that first to sort out depth, then dot matte gold onto only the small focal points.",
+    "trick_prompt": "Monochrome low relief embossed on thick ivory paper, using differences in embossing height and edge shadows to create layers of depth; matte gold accents only on small focal points and serif titles, with generous negative space.",
+    "when": "Any photo that keeps a clear structure once colour is stripped away: old buildings, lighthouses, seaside cottages, or portraits with clean outlines.",
     "tagline": "Presses a photo into an Eastern museum-style bas-relief on thick ivory paper, with matte gold only where it matters.",
     "look": "The subject and a little related setting are rebuilt as a shallow relief in the paper's own colour, as if embossed into heavy ivory paper, with depth built from height differences, edge shadows, subtle light and dark and minimal incised lines, so it is clearly the same object. The view can be from above, straight on, slightly high or along an axis, like a museum display, quiet and with depth. Most of the space is ivory, warm white or pale paper, with a few matte gold details and soft warm light only on the subject's key part. Text is a title and keywords with a few numbers, a place or one short phrase, in restrained gold or dark-grey serif, placed on the central axis, below the subject or aligned with the relief.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "紙上のレリーフ",
-    "tagline": "写真を、厚い乳白色の紙に押し出した東洋の博物館風の浅浮き彫りにし、要所にだけマットな金を置きます。",
+    "name": "乳白の浮き模様・厚紙の浅浮彫り・金箔押しの記念封筒",
+    "old_name": "紙上のレリーフ",
+    "open": "厚手の乳白色の紙を指先でなぞると、高さの違う凹凸に触れられそうです。濃い色はすっかり抜け、淡い影とほんの少しのマットゴールドだけが残っています。",
+    "points": [
+      {
+        "title": "白い紙に吹く海風",
+        "text": "海辺の白い家の1枚では、右上に「海风轻拂」（海風がそっと撫でる）の4文字が縦に並んでいます。草の斜面には細かな型押しが施され、草が右斜めに伏しています。紙に押されただけの草なのに、風がまだ斜面すれすれを吹いているように見えます。",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "白い紙になってもあの冷たい1杯",
+        "text": "カップで顔を隠している1枚では、濃い色の冷たいドリンクもレッサーパンダもすっかり色が抜け、白い紙と同じ色になっています。長い髪は、細長くうねった凸線で描かれています。色が抜けていても、くっきりしたふたの縁に加え、レッサーパンダの輪郭と金色のハートがあれば、あの1杯だとちゃんとわかります。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "プロンプトの「型押しの高低差」は、白い紙の上でどれを厚く、どれを薄く見せるかを決めます。主役は高めに浮かせて影を濃くし、背景は浅く押します。単色の浅浮彫りのプロンプトを書くときは、まずこれで遠近を分けてから、目立たせたい小さなポイントにマットゴールドを添えます。",
+    "trick_prompt": "厚手の乳白色の紙に施した単色の浅浮彫り。型押しの高低差と縁の影で奥行きとメリハリを出し、マットゴールドは目立たせたい一部とセリフ体のタイトルにだけ添える。大きな余白を残す。",
+    "when": "色を抜いても構造がはっきりしている写真なら、どれにも合います。古い建築、灯台、海辺の小屋、輪郭のすっきりした人物写真などにおすすめです。",
+    "tagline": "写真を、厚手の乳白色の紙に型押しした東洋の博物館風の浅浮彫りに仕上げ、要所にだけマットゴールドを少し添えます。",
     "look": "主役と少しの関連する環境を、紙と同じ色の浅いレリーフとして作り直し、厚い乳白色の紙に型押ししたように見せます。高低差、縁の影、繊細な明暗、ごく簡素な線刻で層を分け、同じ対象だと一目でわかるようにします。視点は俯瞰、正面、やや見下ろし、軸に沿った展開などで、博物館の展示のように静かで奥行きがあります。大部分は乳白、温かい白、淡い紙色の余白で、主役のいちばん大事な部分にだけ少しのマットな金とやわらかな暖かい光を加えます。文字はタイトルとキーワードに、少しの番号、地名、短い一言を添え、控えめな金色か濃いグレーのセリフ体で、中央の軸、主役の下、レリーフにそろえた位置に置きます。",
     "traits": [
-      "乳白色の厚紙",
+      "厚手の乳白色の紙",
       "浅い凹凸",
-      "簡素な線刻",
-      "マットな金",
-      "展示"
+      "最小限の線彫り",
+      "マットゴールド",
+      "博物館の展示風"
     ],
     "good": [
       "輪郭と構造のはっきりした建物：塔、牌楼、アーチ橋、あずまや、古い城門",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "종이 위 부조",
-    "tagline": "사진을 두꺼운 유백색 종이에 눌러 낸 동양 박물관풍 얕은 부조로 만들고, 핵심에만 무광 금색을 둡니다.",
+    "name": "순백 양각 · 종이 엠보싱 · 금박 기념 봉투",
+    "old_name": "종이 위 부조",
+    "open": "손끝으로 두꺼운 유백색 종이를 쓸면 올록볼록 솟은 결이 만져질 것 같아요. 짙은 색을 싹 빼고 옅은 그림자와 무광 금색 조금만 남겼어요.",
+    "points": [
+      {
+        "title": "흰 종이 위로 부는 바닷바람",
+        "text": "해변의 하얀 집 그림 오른쪽 위에는 '海风轻拂'(바닷바람이 가볍게 스친다는 뜻) 네 글자가 세로로 적혀 있어요. 풀밭 비탈의 풀들이 자잘한 형압 자국을 따라 오른쪽으로 비스듬히 누워 있어요. 풀은 분명 종이 위에 눌려 있는데도, 바람이 아직 비탈을 스치며 부는 듯해요.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "하얗게 바래도 그대로인 찬 음료",
+        "text": "컵을 들어 얼굴을 가린 그림에서는 짙은 색 차가운 음료와 레서판다까지 흰 종잇빛으로 바랬어요. 긴 머리는 가늘고 길게 굽어진 볼록한 선으로 잡아냈고요. 컵 뚜껑의 접힌 가장자리가 또렷한 데다, 레서판다 윤곽과 금색 하트만 봐도 바로 그 컵인 걸 알아볼 수 있어요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "프롬프트의 '엠보싱의 높낮이 차이'가 흰 종이 위에서 어디가 두껍고 어디가 얇을지 정해요. 주인공은 더 높게 올려 그림자를 짙게 주고, 배경은 얕게 누르는 식이에요. 단색 엠보싱을 쓸 때는 먼저 이걸로 원근을 나누고, 작은 포인트에만 무광 금색을 얹어 보세요.",
+    "trick_prompt": "두꺼운 유백색 종이 위 단색 엠보싱, 엠보싱의 높낮이 차이와 가장자리 그림자로 원근과 층위를 구분함. 부분 포인트와 세리프체 제목에만 무광 금색을 더하고 넓은 여백을 남김.",
+    "when": "색을 빼도 구조가 또렷한 사진이라면 다 잘 어울려요. 옛 건축물, 등대, 해변의 작은 집, 아니면 윤곽이 깔끔한 인물 사진이 좋아요.",
+    "tagline": "사진을 두꺼운 유백색 종이에 동양 박물관풍 얕은 부조로 눌러 찍고, 중요한 곳에만 무광 금색을 살짝 얹습니다.",
     "look": "주인공과 약간의 관련 환경을 종이와 같은 색의 얕은 부조로 다시 정리해, 두꺼운 유백색 종이에 눌러 찍은 듯 보이게 합니다. 높낮이 차이, 가장자리 그림자, 섬세한 명암, 아주 간결한 음각선으로 층을 나누어 같은 대상임을 한눈에 알게 합니다. 시점은 부감, 정면, 약간 내려다보기, 축을 따라 펼치기 등으로 박물관 전시처럼 고요하고 깊이가 있습니다. 대부분은 유백색, 따뜻한 흰색, 연한 종이색 여백이고, 주인공의 가장 중요한 부분에만 약간의 무광 금색과 부드럽고 따뜻한 빛을 더합니다. 글자는 제목과 키워드에 약간의 번호, 장소, 짧은 문장을 더하며, 절제된 금색이나 짙은 회색 세리프체로 중심축, 주인공 아래, 부조와 맞춘 자리에 놓습니다.",
     "traits": [
-      "유백색 두꺼운 종이",
-      "얕은 요철",
-      "간결한 음각선",
+      "두꺼운 유백색 종이",
+      "얕은 양각과 음각",
+      "미니멀 음각선",
       "무광 금색",
-      "전시"
+      "박물관 전시풍"
     ],
     "good": [
       "윤곽과 구조가 분명한 건축: 탑, 패루, 아치 다리, 정자, 옛 성문",
@@ -107,14 +158,31 @@
     ]
   },
   "ar": {
-    "name": "نقش بارز على الورق",
-    "tagline": "يطبع الصورة نقشاً بارزاً خفيفاً على طريقة المتاحف الشرقية فوق ورق عاجي سميك، مع ذهبي مطفأ في الموضع المهم فقط.",
+    "name": "أبيض بنقش خافت · نحت نافر ضحل ورقي · مظروف تذكاري مذهّب",
+    "old_name": "نقش بارز على الورق",
+    "open": "حين تمرّ أطراف الأصابع فوق الورق العاجي السميك، تلمس بروزات متفاوتة الارتفاع. سُحبت الألوان القوية كلها، ولم يبقَ سوى ظلال خفيفة ولمسة من الذهب المطفأ.",
+    "points": [
+      {
+        "title": "نسيم البحر فوق الورق الأبيض",
+        "text": "في صورة البيت الأبيض المطل على البحر، تظهر في الزاوية اليمنى العليا أربعة أحرف صينية مكتوبة عمودياً: «海风轻拂»، ومعناها أن نسيم البحر يهبّ برفق. أما المنحدر العشبي فترسمه آثار كبس دقيقة تميل وتنحني نحو اليمين. ورغم أن العشب مكبوس في الورق، تبدو الريح كأنها ما زالت تهبّ بمحاذاة المنحدر.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "تحوّل إلى ورق أبيض وبقي الكوب نفسه",
+        "text": "في صورة الكوب المرفوع أمام الوجه، ترسم خطوط بارزة رفيعة ومنثنية خصلات الشعر الطويل، بينما يذوب لون المشروب البارد الداكن والباندا الأحمر في بياض الورق. تبقى حافة غطاء الكوب المثنية واضحة، وبفضل القلب الذهبي والخطوط الخارجية للباندا الأحمر، يسهل التعرّف على الكوب نفسه.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "يتحكّم تعبير «تفاوت ارتفاع البروز» في الموجّه بسماكة كل جزء على الورق الأبيض: يرتفع العنصر الرئيسي أكثر ويلقي ظلاً أغمق، بينما تبقى الخلفية أقل بروزاً. عند كتابة موجّه لنحت نافر ضحل أحادي اللون، اعتمد عليه أولاً لفصل القريب عن البعيد، ثم أضف لمسة من الذهب المطفأ على نقطة تركيز صغيرة.",
+    "trick_prompt": "نحت نافر ضحل أحادي اللون على ورق عاجي سميك، باستخدام تفاوت ارتفاع البروز وظلال الحواف للفصل بين طبقات القريب والبعيد؛ تقتصر لمسات الذهب المطفأ على نقاط تركيز موضعية والعنوان بخط serif، مع مساحات فارغة واسعة.",
+    "when": "مناسب للصور التي تحتفظ بوضوح بنيتها بعد إزالة الألوان: مبانٍ قديمة، منارات، بيوت ساحلية صغيرة، أو صور شخصية ذات خطوط خارجية واضحة.",
+    "tagline": "يحوّل الصورة بالكبس إلى نحت نافر ضحل بطابع المتاحف الشرقية على ورق عاجي سميك، مع لمسة ذهب مطفأ في المواضع المهمة فقط.",
     "look": "يُعاد بناء العنصر وقليل من محيطه المرتبط به نقشاً بارزاً خفيفاً بلون الورق نفسه، كأنه مضغوط في ورق عاجي ثقيل، ويُبنى العمق من فروق الارتفاع وظلال الحواف والتدرج الرقيق بين الضوء والعتمة وخطوط محفورة قليلة، فيبقى واضحاً أنه الشيء نفسه. قد يكون المنظور من الأعلى أو من الأمام أو من ارتفاع خفيف أو على امتداد محور، كعرض في متحف، هادئاً وذا عمق. معظم المساحة عاجية أو بيضاء دافئة أو بلون ورق فاتح، مع تفاصيل قليلة بالذهبي المطفأ وضوء دافئ ناعم على أهم جزء من العنصر فقط. النص عنوان وكلمات مفتاحية مع أرقام قليلة أو مكان أو عبارة قصيرة، بخط مذيّل هادئ بلون ذهبي أو رمادي داكن، على المحور الأوسط أو تحت العنصر أو بمحاذاة النقش.",
     "traits": [
       "ورق عاجي سميك",
-      "نقش بارز وغائر خفيف",
-      "حفر خطي بسيط",
-      "ذهبي مطفأ",
+      "نقش خفيف البروز والانخفاض",
+      "حفر خطي مختزل",
+      "ذهب مطفأ",
       "عرض متحفي"
     ],
     "good": [

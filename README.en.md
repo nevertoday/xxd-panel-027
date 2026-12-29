@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 027｜Relief on Paper
+# XXD Panel 027｜Blind-Embossed White · Low Relief · Gold Commemorative Cover
 
 **Presses a photo into an Eastern museum-style bas-relief on thick ivory paper, with matte gold only where it matters.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Run a fingertip across the thick ivory paper and you can feel the ridges rising to different heights. All the bold colour has been drained away, leaving just light shadows and a touch of matte gold.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090444626285261046"><img src="./assets/examples/sample-03.jpg" alt="Sea breeze across white paper"></a><br><strong>Sea breeze across white paper</strong><br>In the white seaside house picture, four vertical characters sit in the top right: “海风轻拂” (a gentle sea breeze). Across the grassy slope, tiny pressed marks slant and lie flat to the right. The grass is pressed into paper, yet the wind still feels like it's skimming across the slope.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Faded to white, still that cold drink"><br><strong>Faded to white, still that cold drink</strong><br>In the picture of someone holding a cup over their face, long hair turns into thin, curving raised lines, while the dark cold drink and the red panda both fade to white paper. The folded rim of the cup lid stays crisp and clear. Even without colour, the red panda's outline and the little gold heart make it easy to recognise as that exact cup.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The prompt phrase “differences in embossing height” decides what sits higher or lower on white paper: the main subject sits higher with heavier shadows, while the background stays in shallower relief. When you write a monochrome low-relief prompt, lean on that first to sort out depth, then dot matte gold onto only the small focal points.
+
+Copy this line:
+
+> Monochrome low relief embossed on thick ivory paper, using differences in embossing height and edge shadows to create layers of depth; matte gold accents only on small focal points and serif titles, with generous negative space.
+
+**When to use it:** Any photo that keeps a clear structure once colour is stripped away: old buildings, lighthouses, seaside cottages, or portraits with clean outlines.
+
+**Formerly:** Relief on Paper<br>**Keywords:** Thick ivory paper · Shallow emboss and deboss · Minimal incised line · Matte gold · Museum display
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 027 prompt.
 
-- **What it looks like:** The subject and a little related setting are rebuilt as a shallow relief in the paper's own colour, as if embossed into heavy ivory paper, with depth built from height differences, edge shadows, subtle light and dark and minimal incised lines, so it is clearly the same object. The view can be from above, straight on, slightly high or along an axis, like a museum display, quiet and with depth. Most of the space is ivory, warm white or pale paper, with a few matte gold details and soft warm light only on the subject's key part. Text is a title and keywords with a few numbers, a place or one short phrase, in restrained gold or dark-grey serif, placed on the central axis, below the subject or aligned with the relief.
-- **Keywords:** Thick ivory paper · Shallow emboss and deboss · Minimal incised line · Matte gold · Museum display
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
